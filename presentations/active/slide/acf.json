@@ -1,0 +1,41 @@
+[
+    {
+        "key": "group_slide",
+        "title": "Slide Settings",
+        "fields": [
+            {
+                "key": "field_slide_id",
+                "label": "Slide ID",
+                "name": "slide_id",
+                "type": "text",
+                "instructions": "Unique ID for URL hash navigation (e.g., 'intro' creates #intro)",
+                "required": 0,
+                "placeholder": "section-1"
+            },
+            {
+                "key": "field_background_color",
+                "label": "Background Color",
+                "name": "background_color",
+                "type": "color_picker",
+                "instructions": "Background color for this slide",
+                "required": 0,
+                "default_value": "#1a1a2e"
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "block",
+                    "operator": "==",
+                    "value": "acf/slide"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true
+    }
+]

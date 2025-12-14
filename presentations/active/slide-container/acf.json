@@ -1,0 +1,91 @@
+[
+    {
+        "key": "group_slide_container",
+        "title": "Slide Container Settings",
+        "fields": [
+            {
+                "key": "field_transition",
+                "label": "Transition",
+                "name": "transition",
+                "type": "select",
+                "instructions": "Choose the transition effect between slides",
+                "required": 0,
+                "choices": {
+                    "slide": "Slide",
+                    "zoom": "Zoom",
+                    "fade": "Fade"
+                },
+                "default_value": "slide",
+                "return_format": "value"
+            },
+            {
+                "key": "field_direction",
+                "label": "Direction",
+                "name": "direction",
+                "type": "select",
+                "instructions": "Direction of slide movement",
+                "required": 0,
+                "choices": {
+                    "horizontal": "Horizontal",
+                    "vertical": "Vertical"
+                },
+                "default_value": "horizontal",
+                "return_format": "value",
+                "conditional_logic": [
+                    [
+                        {
+                            "field": "field_transition",
+                            "operator": "==",
+                            "value": "slide"
+                        }
+                    ]
+                ]
+            },
+            {
+                "key": "field_arrow_position",
+                "label": "Arrow Position",
+                "name": "arrow_position",
+                "type": "select",
+                "instructions": "Position of navigation arrows",
+                "required": 0,
+                "choices": {
+                    "horizontal": "Left / Right",
+                    "vertical": "Top / Bottom"
+                },
+                "default_value": "horizontal",
+                "return_format": "value"
+            },
+            {
+                "key": "field_dot_position",
+                "label": "Dot Navigation Position",
+                "name": "dot_position",
+                "type": "select",
+                "instructions": "Position of dot navigation",
+                "required": 0,
+                "choices": {
+                    "right": "Right",
+                    "left": "Left",
+                    "top": "Top",
+                    "bottom": "Bottom"
+                },
+                "default_value": "right",
+                "return_format": "value"
+            }
+        ],
+        "location": [
+            [
+                {
+                    "param": "block",
+                    "operator": "==",
+                    "value": "acf/slide-container"
+                }
+            ]
+        ],
+        "menu_order": 0,
+        "position": "normal",
+        "style": "default",
+        "label_placement": "top",
+        "instruction_placement": "label",
+        "active": true
+    }
+]
